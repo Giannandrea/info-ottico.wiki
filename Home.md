@@ -1,0 +1,1 @@
+# programma del corso di informatica per Ottici
