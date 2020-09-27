@@ -1,6 +1,6 @@
 # programma del corso di informatica per Ottici
 
-## Prima lezione
+## [Prima lezione](Prima lezione)
 * cosa é un elaboratore (CPU e memoria volatile memoria solida)
 * cosa é un sistema operativo e quali esempi ci sono (Win Linux Mac iOS e Android e quelli per TV Chrome OS, e wearable)
 
