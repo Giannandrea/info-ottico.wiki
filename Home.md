@@ -4,7 +4,7 @@
 * cosa é un elaboratore (CPU e memoria volatile memoria solida)
 * cosa é un sistema operativo e quali esempi ci sono (Win Linux Mac iOS e Android e quelli per TV Chrome OS, e wearable)
 
-## Seconda lezione
+## [Seconda lezione] (https://github.com/Giannandrea/info-ottico/wiki/Seconda-lezione)
 * Cenni sui vari tipi di monitor tecnologie e tipi di illuminazione
 * Stampanti (cenni su tecnologie usate, e informazioni base)
 * Nuovi modelli di pc, mini pc tablet che possono essere usati in negozio/laboratorio.
