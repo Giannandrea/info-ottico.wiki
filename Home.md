@@ -9,18 +9,20 @@
 * Stampanti (cenni su tecnologie usate, e informazioni base)
 * Nuovi modelli di pc, mini pc tablet che possono essere usati in negozio/laboratorio.
 
-## Terza lezione
+## [Terza lezione](https://github.com/Giannandrea/info-ottico/wiki/Terza-lezione)
 - connessione ad internet e basi sulla sicurezza delle connessioni e comunicazioni
 - identificazione di truffe e fishing online
 
-## Quarta lezione 
+## [Quarta lezione](https://github.com/Giannandrea/info-ottico/wiki/Quarta-lezione) 
+
+## quinta lezione
 - programmi per scrittura (basi sui programmi di videoscrittura online e offline)
 - soluzione per piccole grafiche in casa, per email, volantino e biglietti da visita.
 
-## quinta lezione
+## Sesta lezione
 - programmi di calcolo (cenni base su software online e non)
 - web ed email
 
-## Sesta lezione
+## Settima lezione
 - Lato pratico del gdpr
 - Cloud ed archiviazione smart di documenti e files.
