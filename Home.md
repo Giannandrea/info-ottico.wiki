@@ -13,7 +13,9 @@
 - connessione ad internet e basi sulla sicurezza delle connessioni e comunicazioni
 - identificazione di truffe e fishing online
 
-## [Quarta lezione](https://github.com/Giannandrea/info-ottico/wiki/Quarta-lezione) 
+## [Quarta lezione](https://github.com/Giannandrea/info-ottico/wiki/Quarta-lezione)
+- gestione dei dati personali e privacy
+- criptografia dei volumi 
 
 ## quinta lezione
 - programmi per scrittura (basi sui programmi di videoscrittura online e offline)
