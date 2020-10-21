@@ -17,9 +17,9 @@
 - gestione dei dati personali e privacy
 - criptografia dei volumi 
 
-## quinta lezione
-- programmi per scrittura (basi sui programmi di videoscrittura online e offline)
-- soluzione per piccole grafiche in casa, per email, volantino e biglietti da visita.
+## [Quinta lezione](https://github.com/Giannandrea/info-ottico/wiki/Quinta-lezione)
+- self marketing, tu conosci i tuoi clienti
+- come spedire email di marketing nel modo giusto
 
 ## Sesta lezione
 - programmi di calcolo (cenni base su software online e non)
