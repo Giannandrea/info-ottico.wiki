@@ -21,10 +21,6 @@
 - self marketing, tu conosci i tuoi clienti
 - come spedire email di marketing nel modo giusto
 
-## Sesta lezione
-- programmi di calcolo (cenni base su software online e non)
-- web ed email
-
-## Settima lezione
-- Lato pratico del gdpr
-- Cloud ed archiviazione smart di documenti e files.
+## [Sesta lezione](https://github.com/Giannandrea/info-ottico/wiki/Sesta-lezione)
+- Internet, tcp, udp (EXTRA)
+- esercitazione
