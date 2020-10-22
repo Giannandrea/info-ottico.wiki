@@ -1,4 +1,4 @@
-# programma del corso di informatica per Ottici
+# Programma corso di informatica per Ottici, Pisa
 
 ## [Prima lezione](https://github.com/Giannandrea/info-ottico/wiki/Prima-lezione)
 * cosa é un elaboratore (CPU e memoria volatile memoria solida)
